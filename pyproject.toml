@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "testnet-venues"
+version = "0.1.0"
+description = "Testnet-only execution venues behind one interface: Binance USDS-M futures and Hyperliquid."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+binance = ["ccxt>=4"]
+hyperliquid = ["hyperliquid-python-sdk>=0.1", "eth-account>=0.10"]
+dev = ["pytest>=7", "ruff>=0.4"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
