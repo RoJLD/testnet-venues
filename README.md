@@ -21,3 +21,12 @@ pytest
 
 The tests use fake clients: they need no key and no network. This package holds no strategy and is not financial
 advice.
+
+## License
+
+[PolyForm Noncommercial 1.0.0](LICENSE.md): you may use, change and share this code for any noncommercial purpose.
+
+To use it in a paid product or service, or to sell it, ask for a commercial license first: open an issue in this
+repository.
+
+The third-party libraries it installs keep their own licenses.
